@@ -195,6 +195,7 @@
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/nasa777-debug/LEETCODE/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3945-digit-frequency-score](https://github.com/nasa777-debug/LEETCODE/tree/master/3945-digit-frequency-score) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/nasa777-debug/LEETCODE/tree/master/3995-gcd-of-odd-and-even-sums) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/nasa777-debug/LEETCODE/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/nasa777-debug/LEETCODE/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4248-count-commas-in-range-ii](https://github.com/nasa777-debug/LEETCODE/tree/master/4248-count-commas-in-range-ii) |
 | [4286-valid-digit-number](https://github.com/nasa777-debug/LEETCODE/tree/master/4286-valid-digit-number) |
@@ -701,6 +702,7 @@
 | [2600-k-items-with-the-maximum-sum](https://github.com/nasa777-debug/LEETCODE/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2767-maximum-sum-with-exactly-k-elements](https://github.com/nasa777-debug/LEETCODE/tree/master/2767-maximum-sum-with-exactly-k-elements) |
 | [3997-maximize-sum-of-at-most-k-distinct-elements](https://github.com/nasa777-debug/LEETCODE/tree/master/3997-maximize-sum-of-at-most-k-distinct-elements) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/nasa777-debug/LEETCODE/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Monotonic Stack
 |  |
 | ------- |
