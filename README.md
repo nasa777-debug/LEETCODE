@@ -258,6 +258,7 @@
 | [0804-unique-morse-code-words](https://github.com/nasa777-debug/LEETCODE/tree/master/0804-unique-morse-code-words) |
 | [0822-unique-morse-code-words](https://github.com/nasa777-debug/LEETCODE/tree/master/0822-unique-morse-code-words) |
 | [0861-flipping-an-image](https://github.com/nasa777-debug/LEETCODE/tree/master/0861-flipping-an-image) |
+| [0896-monotonic-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0912-sort-an-array) |
 | [0926-find-and-replace-pattern](https://github.com/nasa777-debug/LEETCODE/tree/master/0926-find-and-replace-pattern) |
 | [0932-monotonic-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0932-monotonic-array) |
