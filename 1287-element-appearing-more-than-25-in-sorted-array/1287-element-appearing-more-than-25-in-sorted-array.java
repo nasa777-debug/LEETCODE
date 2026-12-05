@@ -5,7 +5,7 @@ class Solution {
             if(!h.containsKey(arr[i]))   h.put(arr[i],1);
             else    h.put(arr[i],h.get(arr[i])+1);
         }
-        double x=0.25*arr.length;
+        double x=arr.length/4;
         for(Integer y:h.keySet()){
             if(h.get(y)>x){
                 return y;
