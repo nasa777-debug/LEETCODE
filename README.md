@@ -275,6 +275,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/nasa777-debug/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [1221-element-appearing-more-than-25-in-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/1221-element-appearing-more-than-25-in-sorted-array) |
 | [1256-rank-transform-of-an-array](https://github.com/nasa777-debug/LEETCODE/tree/master/1256-rank-transform-of-an-array) |
+| [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nasa777-debug/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/nasa777-debug/LEETCODE/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1354-find-players-with-zero-or-one-losses](https://github.com/nasa777-debug/LEETCODE/tree/master/1354-find-players-with-zero-or-one-losses) |
