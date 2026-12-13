@@ -1,0 +1,9 @@
+class Solution:
+    def replaceDigits(self, s: str) -> str:
+        r=''
+        for i in range(len(s)):
+            if(s[i].isdigit()):
+                r+=chr(ord(s[i-1])+int(s[i]))
+            else:
+                r+=s[i]
+        return r
