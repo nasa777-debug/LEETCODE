@@ -112,6 +112,7 @@
 | [3838-weighted-word-mapping](https://github.com/nasa777-debug/LEETCODE/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/nasa777-debug/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3925-concatenate-array-with-reverse](https://github.com/nasa777-debug/LEETCODE/tree/master/3925-concatenate-array-with-reverse) |
+| [3959-check-good-integer](https://github.com/nasa777-debug/LEETCODE/tree/master/3959-check-good-integer) |
 | [4009-bitwise-or-of-even-numbers-in-an-array](https://github.com/nasa777-debug/LEETCODE/tree/master/4009-bitwise-or-of-even-numbers-in-an-array) |
 ## Math
 |  |
@@ -201,6 +202,7 @@
 | [3895-count-digit-appearances](https://github.com/nasa777-debug/LEETCODE/tree/master/3895-count-digit-appearances) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/nasa777-debug/LEETCODE/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [3945-digit-frequency-score](https://github.com/nasa777-debug/LEETCODE/tree/master/3945-digit-frequency-score) |
+| [3959-check-good-integer](https://github.com/nasa777-debug/LEETCODE/tree/master/3959-check-good-integer) |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/nasa777-debug/LEETCODE/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/nasa777-debug/LEETCODE/tree/master/4000-largest-integer-with-given-digit-sum) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/nasa777-debug/LEETCODE/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
