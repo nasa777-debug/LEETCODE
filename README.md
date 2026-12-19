@@ -279,6 +279,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/nasa777-debug/LEETCODE/tree/master/0989-add-to-array-form-of-integer) |
 | [1001-n-repeated-element-in-size-2n-array](https://github.com/nasa777-debug/LEETCODE/tree/master/1001-n-repeated-element-in-size-2n-array) |
+| [1089-duplicate-zeros](https://github.com/nasa777-debug/LEETCODE/tree/master/1089-duplicate-zeros) |
 | [1168-duplicate-zeros](https://github.com/nasa777-debug/LEETCODE/tree/master/1168-duplicate-zeros) |
 | [1200-minimum-absolute-difference](https://github.com/nasa777-debug/LEETCODE/tree/master/1200-minimum-absolute-difference) |
 | [1207-unique-number-of-occurrences](https://github.com/nasa777-debug/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
@@ -638,6 +639,7 @@
 | [0941-sort-array-by-parity](https://github.com/nasa777-debug/LEETCODE/tree/master/0941-sort-array-by-parity) |
 | [0958-sort-array-by-parity-ii](https://github.com/nasa777-debug/LEETCODE/tree/master/0958-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
+| [1089-duplicate-zeros](https://github.com/nasa777-debug/LEETCODE/tree/master/1089-duplicate-zeros) |
 | [1168-duplicate-zeros](https://github.com/nasa777-debug/LEETCODE/tree/master/1168-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nasa777-debug/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1468-check-if-n-and-its-double-exist](https://github.com/nasa777-debug/LEETCODE/tree/master/1468-check-if-n-and-its-double-exist) |
