@@ -88,6 +88,7 @@
 | [3838-weighted-word-mapping](https://github.com/nasa777-debug/LEETCODE/tree/master/3838-weighted-word-mapping) |
 | [3856-trim-trailing-vowels](https://github.com/nasa777-debug/LEETCODE/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nasa777-debug/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/nasa777-debug/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -116,6 +117,7 @@
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/nasa777-debug/LEETCODE/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/nasa777-debug/LEETCODE/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/nasa777-debug/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/nasa777-debug/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/nasa777-debug/LEETCODE/tree/master/3925-concatenate-array-with-reverse) |
 | [3959-check-good-integer](https://github.com/nasa777-debug/LEETCODE/tree/master/3959-check-good-integer) |
 | [4009-bitwise-or-of-even-numbers-in-an-array](https://github.com/nasa777-debug/LEETCODE/tree/master/4009-bitwise-or-of-even-numbers-in-an-array) |
@@ -204,6 +206,7 @@
 | [3783-mirror-distance-of-an-integer](https://github.com/nasa777-debug/LEETCODE/tree/master/3783-mirror-distance-of-an-integer) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/nasa777-debug/LEETCODE/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/nasa777-debug/LEETCODE/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/nasa777-debug/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/nasa777-debug/LEETCODE/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/nasa777-debug/LEETCODE/tree/master/3908-valid-digit-number) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/nasa777-debug/LEETCODE/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
