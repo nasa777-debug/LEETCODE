@@ -254,6 +254,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/nasa777-debug/LEETCODE/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/nasa777-debug/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/nasa777-debug/LEETCODE/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/nasa777-debug/LEETCODE/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0088-merge-sorted-array) |
@@ -589,6 +590,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/nasa777-debug/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nasa777-debug/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/nasa777-debug/LEETCODE/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/nasa777-debug/LEETCODE/tree/master/0392-is-subsequence) |
@@ -624,6 +626,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nasa777-debug/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/nasa777-debug/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/nasa777-debug/LEETCODE/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/nasa777-debug/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0912-sort-an-array](https://github.com/nasa777-debug/LEETCODE/tree/master/0912-sort-an-array) |
